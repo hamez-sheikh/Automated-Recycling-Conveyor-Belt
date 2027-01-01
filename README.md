@@ -60,7 +60,7 @@ The flowchart below shows the decision logic used by the system to detect and so
 
 The Arduino code used for the conveyor belt system can be found here:
 
-[View Project Code](conveyor-code.pdf)
+[View Project Code](conveyor/conveyor.ino)
 
 ---
 
